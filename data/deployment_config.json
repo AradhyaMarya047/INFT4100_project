@@ -1,0 +1,15 @@
+{
+  "app_path": "D:\\study\\Semester 7\\Deploying AI\\Project\\api\\app.py",
+  "dockerfile_path": "D:\\study\\Semester 7\\Deploying AI\\Project\\api\\Dockerfile",
+  "model_features": [
+    "amount",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "oldbalanceDest",
+    "newbalanceDest"
+  ],
+  "deployment_target": "AWS App Runner",
+  "compose_file": "D:\\study\\Semester 7\\Deploying AI\\Project\\api\\docker-compose.yml",
+  "k8s_manifest_file": "D:\\study\\Semester 7\\Deploying AI\\Project\\api\\k8s-deployment.yaml",
+  "teardown_confirmed": false
+}

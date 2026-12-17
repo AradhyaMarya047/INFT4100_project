@@ -1,0 +1,10 @@
+services:
+  api:
+    build: ./api
+    ports:
+      - "8000:8000"
+    depends_on:
+      - cache
+  cache:
+    image: redis:7-alpine
+    restart: unless-stopped

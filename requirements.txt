@@ -1,0 +1,42 @@
+# INFT 41000 - FraudGuard project requirements
+# Cumulative across all 10 weeks. Re-run `pip install -r requirements.txt`
+# at the start of each new week in case new packages were added.
+#
+# Exact (==) pins are the Week 9 reproducibility fix. The Week 1 packages match what is
+# installed in this project's venv. The packages added in later weeks were tested together
+# on Python 3.13. numpy 2.5.3 has no Python 3.11 build, so Docker images and CI must use
+# Python 3.12 or newer (this project uses 3.13).
+# If a pin does not install on your Python version, run `pip freeze` in your working venv
+# and copy the exact versions from there.
+
+# --- Week 1 ---
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+jupyter==1.1.1
+ipykernel==7.3.0
+
+# --- Week 3 ---
+boto3==1.45.1
+
+# --- Week 5 / 6 ---
+fastapi==0.168.1
+uvicorn==0.58.0
+requests==2.34.2
+
+# --- Week 7 ---
+fairlearn==0.15.0
+shap==0.54.1
+
+# --- Week 8 ---
+locust==2.48.0
+
+# --- Week 9 ---
+scipy==1.18.1
+mlflow==3.18.1
+pytest==9.2.0
+pyyaml==6.0.3
+evidently==0.7.23
